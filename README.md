@@ -104,7 +104,7 @@ Your API will now be available at `http://127.0.0.1:5000/`.
 
 <img width="989" height="661" alt="SS of Register" src="https://github.com/user-attachments/assets/03c4e7d7-3aca-44a0-83fc-fa59a339a508" />
 “Postman request and response for registering a new user.”
----
+
 
 ### **2. Login**
 
