@@ -42,8 +42,8 @@ This project was built to practice building a full CRUD API with authentication 
 1. Clone the repository:
 
 ```bash
-git clone <>
-cd <>
+git clone https://github.com/ArshmanHussain/Flask-REST-API-for-Authentication-CRUD.git
+cd Flask-REST-API-for-Authentication-CRUD
 ```
 
 2. Create and activate a virtual environment:
@@ -129,7 +129,7 @@ Your API will now be available at `http://127.0.0.1:5000/`.
 
 > Copy the `access_token` for use in all protected routes.
 
-**[Insert Screenshot of Login Here]**
+<img width="991" height="662" alt="SS of Login" src="https://github.com/user-attachments/assets/a16732fd-e7d4-435b-885e-e4f8ac418c8d" />
 
 ---
 
@@ -151,7 +151,7 @@ Authorization: Bearer <your_access_token>
 }
 ```
 
-**[Insert Screenshot of Protected Route Here]**
+<img width="985" height="660" alt="SS of protected route" src="https://github.com/user-attachments/assets/e39ad74c-d1a8-4850-9436-70f1785cbbb6" />
 
 ---
 
@@ -183,7 +183,8 @@ Content-Type: application/json
 }
 ```
 
-**[Insert Screenshot of Create Task Here]**
+<img width="981" height="660" alt="SS of Task created successfully" src="https://github.com/user-attachments/assets/6312fae0-f496-485d-9466-7c81a016f658" />
+
 
 ---
 
@@ -212,7 +213,8 @@ Authorization: Bearer <your_access_token>
 }
 ```
 
-**[Insert Screenshot of Get All Tasks Here]**
+<img width="981" height="660" alt="SS of Getting task successfully" src="https://github.com/user-attachments/assets/6ba6dc34-8feb-4633-8f5b-7ca9e536d452" />
+
 
 ---
 
@@ -244,7 +246,7 @@ Content-Type: application/json
 }
 ```
 
-**[Insert Screenshot of Update Task Here]**
+<img width="981" height="660" alt="SS of updated task" src="https://github.com/user-attachments/assets/39369d1a-641b-4841-967b-5c665da692c3" />
 
 ---
 
@@ -266,7 +268,7 @@ Authorization: Bearer <your_access_token>
 }
 ```
 
-**[Insert Screenshot of Delete Task Here]**
+<img width="981" height="660" alt="SS of deletion of task" src="https://github.com/user-attachments/assets/63761fed-531d-43b4-8c74-c3f74f9d6778" />
 
 ---
 
