@@ -131,7 +131,7 @@ Your API will now be available at `http://127.0.0.1:5000/`.
 
 <img width="991" height="662" alt="SS of Login" src="https://github.com/user-attachments/assets/a16732fd-e7d4-435b-885e-e4f8ac418c8d" />
 “Postman request and response for logging in and obtaining the JWT access token (token hidden for security).”
----
+
 
 ### **3. Test Protected Route**
 
@@ -153,7 +153,7 @@ Authorization: Bearer <your_access_token>
 
 <img width="985" height="660" alt="SS of protected route" src="https://github.com/user-attachments/assets/e39ad74c-d1a8-4850-9436-70f1785cbbb6" />
 “Testing a protected route with JWT authentication to verify access control.”
----
+
 
 ### **4. Create a Task**
 
@@ -185,7 +185,7 @@ Content-Type: application/json
 
 <img width="981" height="660" alt="SS of Task created successfully" src="https://github.com/user-attachments/assets/6312fae0-f496-485d-9466-7c81a016f658" />
 “Creating a new task using POST /tasks with title and description.”
----
+
 
 ### **5. Get Tasks**
 
@@ -213,9 +213,8 @@ Authorization: Bearer <your_access_token>
 ```
 
 <img width="981" height="660" alt="SS of Getting task successfully" src="https://github.com/user-attachments/assets/6ba6dc34-8feb-4633-8f5b-7ca9e536d452" />
+“Fetching tasks for the logged-in user using GET /tasks.”
 
-
----
 
 ### **7. Update a Task**
 
@@ -246,8 +245,8 @@ Content-Type: application/json
 ```
 
 <img width="981" height="660" alt="SS of updated task" src="https://github.com/user-attachments/assets/39369d1a-641b-4841-967b-5c665da692c3" />
+“Updating an existing task using PUT /tasks/<task_id> with new title or description.”
 
----
 
 ### **8. Delete a Task**
 
@@ -268,8 +267,8 @@ Authorization: Bearer <your_access_token>
 ```
 
 <img width="981" height="660" alt="SS of deletion of task" src="https://github.com/user-attachments/assets/63761fed-531d-43b4-8c74-c3f74f9d6778" />
+“Deleting a task using DELETE /tasks/<task_id> to remove it from the database.”
 
----
 
 ## **Notes**
 
